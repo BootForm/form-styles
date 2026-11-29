@@ -607,16 +607,34 @@
       <div class="code-block relative">
         <button type="button"
           class="copy-btn absolute right-3 top-3 rounded border border-white/20 bg-white/10 px-2 py-1 text-xs font-medium text-white hover:bg-white/20">Copy</button>
-        <pre class="!m-0 !rounded-none"><code class="language-markup">&lt;fieldset class=&quot;flex flex-col gap-1&quot;&gt;
-  &lt;legend class=&quot;text-sm font-medium&quot;&gt;Project type&lt;/legend&gt;
-  &lt;div class=&quot;flex gap-2&quot;&gt;
-    &lt;label class=&quot;has-[:checked]:border-brand-500 has-[:checked]:bg-brand-50 has-[:checked]:text-brand-600 dark:has-[:checked]:bg-brand-500/20 dark:has-[:checked]:text-brand-500 flex-1 cursor-pointer rounded-md border border-gray-300 px-4 py-2 text-center text-sm font-medium dark:border-gray-600&quot;&gt;
-      &lt;input type=&quot;radio&quot; name=&quot;project_type&quot; value=&quot;new&quot; class=&quot;sr-only&quot; checked&gt;
-      New site
+        <pre class="!m-0 !rounded-none"><code class="language-markup">&lt;fieldset class=&quot;flex flex-col gap-3&quot;&gt;
+  &lt;legend class=&quot;mb-2 text-sm font-medium&quot;&gt;Budget&lt;/legend&gt;
+  &lt;div class=&quot;grid grid-cols-1 gap-3 sm:grid-cols-3&quot;&gt;
+    &lt;label class=&quot;has-[:checked]:border-brand-500 has-[:checked]:bg-brand-50 has-[:checked]:text-brand-600 dark:has-[:checked]:bg-brand-500/20 dark:has-[:checked]:text-brand-500 has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand-500 flex cursor-pointer items-start gap-3 rounded-lg border border-gray-300 p-4 dark:border-gray-600&quot;&gt;
+      &lt;input type=&quot;radio&quot; name=&quot;budget_range&quot; value=&quot;under_2000&quot; class=&quot;sr-only&quot;&gt;
+      &lt;span class=&quot;mt-1 size-4 shrink-0 rounded-full border border-gray-400&quot;&gt;&lt;/span&gt;
+      &lt;span&gt;
+        &lt;span class=&quot;block text-sm font-semibold&quot;&gt;Under €2,000&lt;/span&gt;
+        &lt;span class=&quot;mt-1 block text-sm text-gray-600 dark:text-gray-400&quot;&gt;A one-page site or a small update.&lt;/span&gt;
+      &lt;/span&gt;
     &lt;/label&gt;
-    &lt;label class=&quot;has-[:checked]:border-brand-500 has-[:checked]:bg-brand-50 has-[:checked]:text-brand-600 dark:has-[:checked]:bg-brand-500/20 dark:has-[:checked]:text-brand-500 flex-1 cursor-pointer rounded-md border border-gray-300 px-4 py-2 text-center text-sm font-medium dark:border-gray-600&quot;&gt;
-      &lt;input type=&quot;radio&quot; name=&quot;project_type&quot; value=&quot;redesign&quot; class=&quot;sr-only&quot;&gt;
-      Redesign
+
+    &lt;label class=&quot;has-[:checked]:border-brand-500 has-[:checked]:bg-brand-50 has-[:checked]:text-brand-600 dark:has-[:checked]:bg-brand-500/20 dark:has-[:checked]:text-brand-500 has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand-500 flex cursor-pointer items-start gap-3 rounded-lg border border-gray-300 p-4 dark:border-gray-600&quot;&gt;
+      &lt;input type=&quot;radio&quot; name=&quot;budget_range&quot; value=&quot;2000_5000&quot; class=&quot;sr-only&quot; checked&gt;
+      &lt;span class=&quot;mt-1 size-4 shrink-0 rounded-full border border-gray-400&quot;&gt;&lt;/span&gt;
+      &lt;span&gt;
+        &lt;span class=&quot;block text-sm font-semibold&quot;&gt;€2,000 to €5,000&lt;/span&gt;
+        &lt;span class=&quot;mt-1 block text-sm text-gray-600 dark:text-gray-400&quot;&gt;A multi-page site with a contact form.&lt;/span&gt;
+      &lt;/span&gt;
+    &lt;/label&gt;
+
+    &lt;label class=&quot;has-[:checked]:border-brand-500 has-[:checked]:bg-brand-50 has-[:checked]:text-brand-600 dark:has-[:checked]:bg-brand-500/20 dark:has-[:checked]:text-brand-500 has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand-500 flex cursor-pointer items-start gap-3 rounded-lg border border-gray-300 p-4 dark:border-gray-600&quot;&gt;
+      &lt;input type=&quot;radio&quot; name=&quot;budget_range&quot; value=&quot;over_5000&quot; class=&quot;sr-only&quot;&gt;
+      &lt;span class=&quot;mt-1 size-4 shrink-0 rounded-full border border-gray-400&quot;&gt;&lt;/span&gt;
+      &lt;span&gt;
+        &lt;span class=&quot;block text-sm font-semibold&quot;&gt;Over €5,000&lt;/span&gt;
+        &lt;span class=&quot;mt-1 block text-sm text-gray-600 dark:text-gray-400&quot;&gt;A larger build, a shop or custom features.&lt;/span&gt;
+      &lt;/span&gt;
     &lt;/label&gt;
   &lt;/div&gt;
 &lt;/fieldset&gt;</code></pre>
